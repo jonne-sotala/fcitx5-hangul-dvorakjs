@@ -1,4 +1,4 @@
-# fcitx-hangul-dvorakjs
+# fcitx5-hangul-dvorakjs
 
 Patch for fcitx-hangul that enables the use of my own dvorak-js 
 layout without having to switch to the us layout when typing hangul.
@@ -25,11 +25,11 @@ makepkg
 
 ### Outcomes:
 
-*If patch applies cleanly, then*
+**If patch applies cleanly, then**
 
-You’re done.
+1. You’re done.
 
-*If patch fails, then*
+**If patch fails, then**
 
 1. Rebase the patch on the new upstream
 
