@@ -3,31 +3,17 @@
 Patch for fcitx-hangul that enables the use of my own dvorak-js 
 layout without having to switch to the us layout when typing hangul.
 
-## How to update when upstream changes
+## How to update when upstream is updated
 
-### When Arch updates `fcitx5-hangul`:
+When a new version of `fcitx5-hangul` is released:
 
-1. Pull the new PKGBUILD:
+1. Update `pkgver` in `PKGBUILD` to the new upstream version.
 
-```
-pkgctl repo clone fcitx5-hangul
-```
-
-2. Update your PKGBUILD:
-
-- bump pkgver
-
-3. Try building:
+2. Build and install:
 
 ```
-makepkg
+makepkg -si
 ```
-
-### Outcomes:
-
-**If patch applies cleanly, then**
-
-1. You’re done.
 
 **If patch fails, then**
 
