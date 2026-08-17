@@ -3,10 +3,11 @@
 
 pkgname=fcitx5-hangul-dvorakjs
 _pkgname=fcitx5-hangul
-pkgver=5.1.8
+pkgver=5.1.10
 pkgrel=1
 pkgdesc="Hangul Wrapper for Fcitx5 with dvorak-js support"
 arch=('x86_64')
+options=(!debug)
 url="https://github.com/fcitx/fcitx5-hangul"
 license=('GPL')
 depends=('fcitx5' 'libhangul')
